@@ -50,6 +50,7 @@ export default function Home() {
 
                 <div className="min-h-0 flex-1">
                     <CopilotChat
+                        attachments={{enabled: true}}
                         labels={{
                             welcomeMessageText: "AG2 Agent",
                             chatInputPlaceholder: "Message AG2 Agent...",
